@@ -29,9 +29,7 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Optional - lock files (if you want)
-package-lock.json
-yarn.lock
+
 
 # Optional - nodemon debug
 *.pid
